@@ -7,7 +7,7 @@ import streamlit as st
 
 ROOT = Path(__file__).resolve().parents[1]
 METADATA_PATH = ROOT / "models" / "metadata.json"
-API_URL = "http://127.0.0.1:8000/predict"
+API_URL = "https://fraud-detection-api-yrh1.onrender.com/predict"
 
 REFERENCE_DATE = date(2013, 9, 1)
 
